@@ -268,7 +268,7 @@ ul {
    ========================================================================== */
 .sec-principal {
     width: 100%;
-    padding: 0 0 24px 0;
+    padding: 0 0 28px 0;
     background-color: var(--bg-main);
 }
 
@@ -530,10 +530,10 @@ ul {
 }
 
 /* ==========================================================================
-   SELETOR RÁPIDO & MENU CASCATA
+   SELETOR RÁPIDO & MENU CASCATA (SUPORTE A CLIQUE DIRETO NO ARO)
    ========================================================================== */
 .sec-seletor {
-    padding: 5px 0 25px 0;
+    padding: 8px 0 38px 0;
     background-color: var(--bg-main);
 }
 
@@ -660,7 +660,7 @@ ul {
 }
 
 .aro-header {
-    padding: 8px 15px;
+    padding: 10px 15px;
     font-size: 0.85rem;
     font-weight: 700;
     color: var(--tertiary-black);
@@ -668,20 +668,24 @@ ul {
     justify-content: space-between;
     align-items: center;
     cursor: pointer;
+    user-select: none;
     transition: var(--transition);
 }
 
 .aro-header i {
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
+    transition: transform 0.25s ease;
 }
 
-.aro-item-group:hover > .aro-header {
+.aro-item-group:hover > .aro-header,
+.aro-item-group.open > .aro-header {
     background-color: var(--primary-yellow);
     color: var(--tertiary-black);
 }
 
-.aro-item-group:hover > .aro-header i {
+.aro-item-group:hover > .aro-header i,
+.aro-item-group.open > .aro-header i {
     color: var(--tertiary-black);
 }
 
@@ -702,12 +706,13 @@ ul {
     z-index: 1300;
 }
 
-.aro-item-group:hover .medidas-subbox {
+.aro-item-group:hover .medidas-subbox,
+.aro-item-group.open .medidas-subbox {
     display: flex;
 }
 
 .medida-option {
-    padding: 8px 12px;
+    padding: 9px 12px;
     font-size: 0.8rem;
     font-weight: 600;
     color: #e2e8f0;
@@ -740,26 +745,49 @@ ul {
 }
 
 /* ==========================================================================
-   PRODUTOS, SEÇÕES POR MODELO, LINHA ÚNICA (MÁX 4) & SETA LATERAL
+   PRODUTOS, SEPARAÇÃO VISUAL ENTRE SEÇÕES, LINHA ÚNICA & SETAS LATERAIS
    ========================================================================== */
 .sec-produtos {
-    padding: 36px 0;
+    position: relative;
+    padding: 52px 0;
     background-color: var(--bg-main);
+    border-top: 2px solid var(--border-light);
+}
+
+/* Separador decorativo centralizado entre seções */
+.sec-produtos::before {
+    content: "";
+    position: absolute;
+    top: -11px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 20px;
+    height: 20px;
+    background-color: var(--primary-yellow);
+    border: 3px solid var(--tertiary-black);
+    border-radius: 4px;
+    z-index: 5;
+    box-shadow: 0 3px 8px rgba(18, 20, 23, 0.16);
 }
 
 .sec-golden-eagle {
-    background: linear-gradient(180deg, rgba(255, 183, 3, 0.09) 0%, rgba(244, 246, 248, 0.7) 100%);
-    border-top: 2px solid rgba(255, 183, 3, 0.35);
+    background: linear-gradient(180deg, #fffdf5 0%, #f4f6f8 100%);
+    border-top: 3px solid var(--primary-yellow);
 }
 
 .sec-wolverine-at {
-    background: linear-gradient(180deg, rgba(18, 20, 23, 0.06) 0%, rgba(244, 246, 248, 0.85) 100%);
-    border-top: 2px dashed rgba(18, 20, 23, 0.25);
+    background: linear-gradient(180deg, #eef1f5 0%, #f8fafc 100%);
+    border-top: 3px solid var(--tertiary-black);
 }
 
 .sec-peregrine {
-    background: linear-gradient(180deg, rgba(251, 133, 0, 0.09) 0%, rgba(244, 246, 248, 0.75) 100%);
-    border-top: 2px solid rgba(251, 133, 0, 0.3);
+    background: linear-gradient(180deg, #fff8f0 0%, #f4f6f8 100%);
+    border-top: 3px solid var(--primary-hover);
+}
+
+#rodas.sec-produtos {
+    background: linear-gradient(180deg, #ffffff 0%, #eef2f6 100%);
+    border-top: 3px solid #cbd5e1;
 }
 
 .section-header-row {
@@ -857,7 +885,7 @@ ul {
     border-color: var(--tertiary-black);
 }
 
-/* Linha única com até 4 itens e seta lateral no fim da largura */
+/* Linha única com até 4 itens no desktop e 1 item por vez no mobile */
 .carousel-row-shell {
     position: relative;
     display: flex;
@@ -910,6 +938,20 @@ ul {
 
 .row-side-arrow.arrow-left {
     left: -14px;
+}
+
+.mobile-slide-counter {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: var(--tertiary-black);
+    color: var(--primary-yellow);
+    font-size: 0.72rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    z-index: 6;
+    box-shadow: 0 4px 10px rgba(18, 20, 23, 0.18);
 }
 
 .product-card {
@@ -1042,8 +1084,25 @@ ul {
    BANNER MERCADO LIVRE FULL
    ========================================================================== */
 .sec-mercadolivre {
-    padding: 25px 0 40px 0;
+    position: relative;
+    padding: 46px 0 48px 0;
     background-color: var(--bg-main);
+    border-top: 3px solid #e6cb12;
+}
+
+.sec-mercadolivre::before {
+    content: "";
+    position: absolute;
+    top: -11px;
+    left: 50%;
+    transform: translateX(-50%) rotate(45deg);
+    width: 20px;
+    height: 20px;
+    background-color: #3483fa;
+    border: 3px solid #ffffff;
+    border-radius: 4px;
+    z-index: 5;
+    box-shadow: 0 3px 8px rgba(18, 20, 23, 0.16);
 }
 
 .ml-banner-card {
@@ -1753,7 +1812,7 @@ ul {
     color: var(--text-dark);
     position: relative;
     padding-top: 10px;
-    border-top: 2px solid var(--border-light);
+    border-top: 3px solid var(--tertiary-black);
     box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.03);
 }
 
@@ -1912,7 +1971,7 @@ ul {
 }
 
 /* ==========================================================================
-   MEDIA QUERIES - RESPONSIVIDADE COMPLETA (SEM SOBRAS OU ESPAÇOS LATERAIS)
+   MEDIA QUERIES - RESPONSIVIDADE COMPLETA (MOBILE OTIMIZADO)
    ========================================================================== */
 @media (max-width: 992px) {
     .form-row {
@@ -1964,15 +2023,40 @@ ul {
     .form-row {
         grid-template-columns: 1fr;
     }
+
+    /* 1 único card por seção no celular com respiro para as setas laterais */
     .products-grid.single-row-grid {
         grid-template-columns: 1fr;
+        padding: 0 22px;
+    }
+    .row-side-arrow {
+        width: 40px;
+        height: 40px;
     }
     .row-side-arrow.arrow-right {
-        right: 6px;
+        right: -4px;
     }
     .row-side-arrow.arrow-left {
-        left: 6px;
+        left: -4px;
     }
+    .mobile-slide-counter {
+        right: 34px;
+    }
+
+    /* Separação visual reforçada entre cada seção no celular */
+    .sec-seletor {
+        padding: 12px 0 42px 0;
+    }
+    .sec-produtos {
+        padding: 46px 0 50px 0;
+        margin-top: 6px;
+        box-shadow: inset 0 8px 18px rgba(18, 20, 23, 0.03);
+    }
+    .sec-mercadolivre {
+        padding: 44px 0 46px 0;
+        margin-top: 6px;
+    }
+
     .ml-banner-card {
         flex-direction: column;
         text-align: center;
@@ -1988,13 +2072,25 @@ ul {
     .brands-modal-body {
         grid-template-columns: 1fr;
     }
-    
+
+    /* Menu de Aros no mobile: abre apenas no clique (.open), sem depender de hover/segurar */
     .aros-mega-menu {
         position: static;
         box-shadow: none;
-        border: none;
+        border: 1px solid var(--border-light);
         background: #f8fafc;
-        margin-top: 5px;
+        margin-top: 6px;
+        max-height: 360px;
+        overflow-y: auto;
+    }
+    .aro-item-group:hover .medidas-subbox {
+        display: none;
+    }
+    .aro-item-group.open .medidas-subbox {
+        display: flex;
+    }
+    .aro-item-group.open > .aro-header i {
+        transform: rotate(90deg);
     }
     .medidas-subbox {
         position: static;
@@ -2002,14 +2098,17 @@ ul {
         max-height: none;
         box-shadow: none;
         border: none;
+        border-top: 1px solid #cbd5e1;
         border-radius: 0;
         background: #e2e8f0;
     }
     .medida-option {
         color: var(--text-dark);
-        padding-left: 20px;
+        padding: 11px 18px;
+        border-bottom: 1px solid rgba(18, 20, 23, 0.06);
     }
-    .medida-option:hover {
+    .medida-option:hover,
+    .medida-option:active {
         background: var(--primary-yellow);
         color: var(--tertiary-black);
     }
