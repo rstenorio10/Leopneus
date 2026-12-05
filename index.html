@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Léo Pneus e Rodas | Loja Oficial de Pneus e Rodas Esportivas</title>
+    <meta name="description" content="Léo Pneus e Rodas - Melhores marcas de pneus (Denali, Pirelli, Michelin, Bridgestone, Goodyear, Continental, Firestone) e rodas esportivas com instalação grátis e entrega rápida.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style-2.css">
+</head>
+<body>
+    <!-- Topbar de Contato Rápido -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="info-contato">
+                <span><i class="fa-solid fa-location-dot"></i> Atendimento em Toda Região</span>
+                <span><i class="fa-solid fa-truck-fast"></i> Entrega Rápida & Instalação Grátis</span>
+            </div>
+            <div class="redes-sociais">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Principal (Sem Menu de Navegação conforme solicitado) -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logotipo">
+                <div class="logo-wrapper">
+                    <img class="logo" src="./assets/img/logotipo.jfif" alt="Logo Léo Pneus e Rodas">
+                </div>
+                <div class="titulo">
+                    <h1>LÉO PNEUS <span>&</span> RODAS</h1>
+                    <small>ALTA PERFORMANCE & SEGURANÇA</small>
+                </div>
+            </a>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Buscar medida (ex: 175/70 R13, Aro 15, Roda)...">
+                <button type="button" id="searchBtn" aria-label="Pesquisar"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <div class="header-actions">
+                <button type="button" class="cart-btn" id="cartTrigger" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Principal: Banner Full-Width Amarelo + Trilho Contínuo Direita -> Esquerda -->
+    <section class="sec-principal" id="inicio">
+        <div class="hero-yellow-panel">
+            <div class="container">
+                <div class="hero-viewport" id="heroViewport">
+                    <div class="hero-track" id="heroTrack">
+                        <!-- Slide 1: Super Oferta Denali -->
+                        <div class="hero-slide" data-slide-index="0">
+                            <div class="slide-content-grid">
+                                <div class="slide-text-side">
+                                    <span class="badge-promo-yellow">
+                                        <i class="fa-solid fa-bolt"></i> SUPER OFERTA DENALI • ESTOQUE LIMITADO
+                                    </span>
+                                    <h2>
+                                        Pneus Originais com <br>
+                                        <span class="hand-drawn-wrap">
+                                            <span class="hand-drawn-text">Preço Direto de Fábrica!</span>
+                                            <svg class="hand-drawn-underline" viewBox="0 0 320 18" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                                                <path d="M4 13C78 4 218 3 316 11" stroke="#121417" stroke-width="4" stroke-linecap="round"/>
+                                                <path d="M22 16C112 10 232 10 298 15" stroke="#121417" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+                                            </svg>
+                                        </span>
+                                    </h2>
+                                    <p>Trabalhamos com toda a linha <strong>Denali</strong> (Golden Eagle, Wolverine A/T e Peregrine) além de Pirelli, Michelin e Goodyear. Segurança, durabilidade e instalação gratuita.</p>
+                                    <div class="slide-cta-row">
+                                        <a href="#seletor-rapido" class="btn-hero-dark">
+                                            <i class="fa-solid fa-magnifying-glass"></i> Buscar Medida
+                                        </a>
+                                        <ul class="horizontal-benefits">
+                                            <li><i class="fa-solid fa-check-circle"></i> 5 Anos Garantia</li>
+                                            <li><i class="fa-solid fa-check-circle"></i> Selo INMETRO</li>
+                                            <li><i class="fa-solid fa-check-circle"></i> Instalação Grátis</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="slide-image-side">
+                                    <div class="cutout-stage">
+                                        <span class="cutout-stamp">NOVO • DOT RECENTE</span>
+                                        <img src="./assets/img/conj-pneus.png" alt="Conjunto de Pneus Denali" class="cutout-img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2: Linha SUV & Pick-up All-Terrain -->
+                        <div class="hero-slide" data-slide-index="1">
+                            <div class="slide-content-grid">
+                                <div class="slide-text-side">
+                                    <span class="badge-promo-yellow">
+                                        <i class="fa-solid fa-mountain-sun"></i> LINHA WOLVERINE A/T • USO MISTO
+                                    </span>
+                                    <h2>
+                                        Força Total para <br>
+                                        <span class="hand-drawn-wrap">
+                                            <span class="hand-drawn-text">Asfalto, Terra e Carga!</span>
+                                            <svg class="hand-drawn-underline" viewBox="0 0 320 18" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                                                <path d="M4 13C78 4 218 3 316 11" stroke="#121417" stroke-width="4" stroke-linecap="round"/>
+                                                <path d="M22 16C112 10 232 10 298 15" stroke="#121417" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+                                            </svg>
+                                        </span>
+                                    </h2>
+                                    <p>A linha <strong>Denali Wolverine A/T</strong> entrega blocos reforçados e máxima tração para SUVs e picapes do Aro 15 ao Aro 20 com rodagem silenciosa na cidade.</p>
+                                    <div class="slide-cta-row">
+                                        <a href="#linha-wolverine" class="btn-hero-dark">
+                                            <i class="fa-solid fa-truck-monster"></i> Ver Linha Wolverine
+                                        </a>
+                                        <ul class="horizontal-benefits">
+                                            <li><i class="fa-solid fa-check-circle"></i> Ombros Reforçados</li>
+                                            <li><i class="fa-solid fa-check-circle"></i> Aderência na Chuva</li>
+                                            <li><i class="fa-solid fa-check-circle"></i> Até 6x Sem Juros</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="slide-image-side">
+                                    <div class="cutout-stage">
+                                        <span class="cutout-stamp">ALL-TERRAIN PRO</span>
+                                        <img src="./assets/img/conjunto-pneus.webp" alt="Pneus SUV e Pick-up All-Terrain" class="cutout-img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3: Linha Esportiva Peregrine & Rodas -->
+                        <div class="hero-slide" data-slide-index="2">
+                            <div class="slide-content-grid">
+                                <div class="slide-text-side">
+                                    <span class="badge-promo-yellow">
+                                        <i class="fa-solid fa-gauge-high"></i> PEREGRINE SPORT • AROS 18 AO 22
+                                    </span>
+                                    <h2>
+                                        Visual Esportivo e <br>
+                                        <span class="hand-drawn-wrap">
+                                            <span class="hand-drawn-text">Resposta Precisa na Curva!</span>
+                                            <svg class="hand-drawn-underline" viewBox="0 0 320 18" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                                                <path d="M4 13C78 4 218 3 316 11" stroke="#121417" stroke-width="4" stroke-linecap="round"/>
+                                                <path d="M22 16C112 10 232 10 298 15" stroke="#121417" stroke-width="2.2" stroke-linecap="round" opacity="0.72"/>
+                                            </svg>
+                                        </span>
+                                    </h2>
+                                    <p>Combine pneus de perfil baixo <strong>Denali Peregrine</strong> com <strong>Rodas de Liga Leve</strong> exclusivas e transforme a dirigibilidade e o visual do seu carro.</p>
+                                    <div class="slide-cta-row">
+                                        <a href="#linha-peregrine" class="btn-hero-dark">
+                                            <i class="fa-solid fa-fire"></i> Ver Linha Peregrine
+                                        </a>
+                                        <ul class="horizontal-benefits">
+                                            <li><i class="fa-solid fa-check-circle"></i> Aros 18, 19, 20, 21 e 22</li>
+                                            <li><i class="fa-solid fa-check-circle"></i> Rodas Liga Leve</li>
+                                            <li><i class="fa-solid fa-check-circle"></i> Montagem Gratuita</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="slide-image-side">
+                                    <div class="cutout-stage">
+                                        <span class="cutout-stamp">ALTA PERFORMANCE</span>
+                                        <img src="./assets/img/aro13-70-2.webp" alt="Pneu Esportivo Perfil Baixo" class="cutout-img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controles e Indicadores do Banner -->
+                <div class="hero-controls-bar">
+                    <button type="button" class="hero-arrow" id="prevHeroSlide" aria-label="Banner anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="slide-dots" role="tablist" aria-label="Navegação de banners">
+                        <button type="button" class="dot active" data-index="0" aria-label="Banner 1"></button>
+                        <button type="button" class="dot" data-index="1" aria-label="Banner 2"></button>
+                        <button type="button" class="dot" data-index="2" aria-label="Banner 3"></button>
+                    </div>
+                    <button type="button" class="hero-arrow" id="nextHeroSlide" aria-label="Próximo banner">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 2: Seletor Rápido de Pneus ou Rodas (Cascata Aro -> Medidas Denali / Rodas) -->
+    <section class="sec-seletor" id="seletor-rapido">
+        <div class="container">
+            <div class="hero-card horizontal-card">
+                <h3><i class="fa-solid fa-calculator"></i> Encontre seu Pneu ou Roda por Aro e Medida</h3>
+                <form id="pneuSelectorForm" class="horizontal-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="categoriaProduto">Categoria do Produto:</label>
+                            <select id="categoriaProduto">
+                                <option value="Pneus" selected>Pneus</option>
+                                <option value="Rodas">Rodas Esportivas</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="qtdPneu">Quantidade:</label>
+                            <select id="qtdPneu">
+                                <option value="1" selected>1 Unidade</option>
+                                <option value="2">2 Unidades (Par)</option>
+                                <option value="4">4 Unidades (Jogo)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group dropdown-medida-group">
+                            <label id="labelMedidaSeletor">Medida / Aro / Preço Unitário:</label>
+                            <!-- Seletor Customizado em Cascata (Aro -> Medidas da Planilha Denali ou Rodas) -->
+                            <div class="selector-dropdown-wrapper">
+                                <div class="custom-select-trigger" id="selectAroTrigger">
+                                    <span id="selectedAroText">Selecione o Aro e Medida...</span>
+                                    <i class="fa-solid fa-chevron-right"></i>
+                                </div>
+                                <input type="hidden" id="medidaPneu" required>
+
+                                <!-- Menu de Aros para PNEUS (Planilha Denali) -->
+                                <div class="aros-mega-menu menu-ativo" id="arosMegaMenu">
+                                    <!-- ARO 15 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 15 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="175/65 R15">175/65 R15 88H XL Golden Eagle - R$ 209,90</div>
+                                            <div class="medida-option" data-medida="185/55 R15">185/55 R15 82V Golden Eagle - R$ 219,90</div>
+                                            <div class="medida-option" data-medida="195/50 R15">195/50 R15 82V Golden Eagle - R$ 229,90</div>
+                                            <div class="medida-option" data-medida="195/60 R15">195/60 R15 88V Golden Eagle - R$ 229,90</div>
+                                            <div class="medida-option" data-medida="205/65 R15">205/65 R15 94H Golden Eagle - R$ 269,90</div>
+                                            <div class="medida-option" data-medida="205/70 R15">205/70 R15 96H Wolverine WV09 A/T - R$ 339,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 16 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 16 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="175/55 R16">175/55 R16 80H Golden Eagle GE10 - R$ 299,90</div>
+                                            <div class="medida-option" data-medida="185/55 R16">185/55 R16 87V XL Golden Eagle - R$ 269,90</div>
+                                            <div class="medida-option" data-medida="195/50 R16">195/50 R16 88V XL Golden Eagle - R$ 259,90</div>
+                                            <div class="medida-option" data-medida="205/60 R16">205/60 R16 92H Wolverine WV09 A/T - R$ 319,90</div>
+                                            <div class="medida-option" data-medida="205/65 R16">205/65 R16 95V Golden Eagle - R$ 299,90</div>
+                                            <div class="medida-option" data-medida="215/65 R16">215/65 R16 98T Wolverine WV11 A/T WL - R$ 419,90</div>
+                                            <div class="medida-option" data-medida="235/70 R16">235/70 R16 106T Wolverine WV09 A/T - R$ 469,90</div>
+                                            <div class="medida-option" data-medida="245/70 R16">245/70 R16 111T XL Wolverine WV09 A/T - R$ 529,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 17 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 17 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="205/45 ZR17">205/45 ZR17 88Y XL Golden Eagle + - R$ 279,90</div>
+                                            <div class="medida-option" data-medida="205/55 ZR17">205/55 ZR17 95W XL Golden Eagle + - R$ 329,90</div>
+                                            <div class="medida-option" data-medida="215/45 ZR17">215/45 ZR17 91Y XL Golden Eagle + - R$ 299,90</div>
+                                            <div class="medida-option" data-medida="215/50 R17">215/50 R17 95W XL Golden Eagle + - R$ 339,90</div>
+                                            <div class="medida-option" data-medida="215/55 R17">215/55 R17 98Y XL Golden Eagle + - R$ 349,90</div>
+                                            <div class="medida-option" data-medida="225/45 R17">225/45 R17 94W XL Golden Eagle + - R$ 329,90</div>
+                                            <div class="medida-option" data-medida="225/50 R17">225/50 R17 98Y XL Golden Eagle + - R$ 349,90</div>
+                                            <div class="medida-option" data-medida="225/60 R17">225/60 R17 99H Golden Eagle + - R$ 399,90</div>
+                                            <div class="medida-option" data-medida="225/65 R17">225/65 R17 (2 Modelos Denali) - a partir de R$ 399,90</div>
+                                            <div class="medida-option" data-medida="265/65 R17">265/65 R17 1125 Wolverine WV11 A/T WL - R$ 649,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 18 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 18 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="165/40 R18">165/40 R18 85V XL Peregrine - R$ 269,90</div>
+                                            <div class="medida-option" data-medida="225/40 ZR18">225/40 ZR18 92Y XL Golden Eagle + - R$ 329,90</div>
+                                            <div class="medida-option" data-medida="225/45 R18">225/45 R18 95Y XL Golden Eagle + - R$ 349,90</div>
+                                            <div class="medida-option" data-medida="225/50 R18">225/50 R18 99W XL Golden Eagle + - R$ 449,90</div>
+                                            <div class="medida-option" data-medida="225/60 R18">225/60 R18 104VV XL Wolverine WV06 A/T - R$ 479,90</div>
+                                            <div class="medida-option" data-medida="235/45 R18">235/45 R18 98Y XL Golden Eagle + - R$ 379,90</div>
+                                            <div class="medida-option" data-medida="235/50 R18">235/50 R18 101Y XL Golden Eagle + - R$ 429,90</div>
+                                            <div class="medida-option" data-medida="235/60 R18">235/60 R18 107V XL Golden Eagle + - R$ 469,90</div>
+                                            <div class="medida-option" data-medida="265/60 R18">265/60 R18 110T Wolverine WV11 A/T WL - R$ 629,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 19 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 19 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="225/40 ZR19">225/40 ZR19 93Y XL Golden Eagle + - R$ 399,90</div>
+                                            <div class="medida-option" data-medida="235/35 ZR19">235/35 ZR19 91Y XL Golden Eagle + - R$ 399,90</div>
+                                            <div class="medida-option" data-medida="235/45 ZR19">235/45 ZR19 99Y XL Golden Eagle + - R$ 429,90</div>
+                                            <div class="medida-option" data-medida="235/50 R19">235/50 R19 99W Golden Eagle + - R$ 449,90</div>
+                                            <div class="medida-option" data-medida="235/55 R19">235/55 R19 105W XL Golden Eagle + - R$ 499,90</div>
+                                            <div class="medida-option" data-medida="245/35 R19">245/35 R19 97W XL Peregrine - R$ 449,90</div>
+                                            <div class="medida-option" data-medida="245/45 R19">245/45 R19 102Y XL Peregrine - R$ 529,90</div>
+                                            <div class="medida-option" data-medida="255/35 ZR19">255/35 ZR19 96Y XL Golden Eagle + - R$ 499,90</div>
+                                            <div class="medida-option" data-medida="255/45 R19">255/45 R19 104V XL Golden Eagle + - R$ 499,90</div>
+                                            <div class="medida-option" data-medida="275/40 R19">275/40 R19 101Y Peregrine - R$ 599,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 20 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 20 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="225/35 ZR20">225/35 ZR20 90W XL Peregrine - R$ 399,90</div>
+                                            <div class="medida-option" data-medida="245/35 ZR20">245/35 ZR20 95W XL Peregrine - R$ 499,90</div>
+                                            <div class="medida-option" data-medida="245/40 R20">245/40 R20 99W XL Peregrine - R$ 499,90</div>
+                                            <div class="medida-option" data-medida="245/45 R20">245/45 R20 103W XL Peregrine SUV - R$ 499,90</div>
+                                            <div class="medida-option" data-medida="245/50 R20">245/50 R20 102W Peregrine SUV - R$ 579,90</div>
+                                            <div class="medida-option" data-medida="255/45 R20">255/45 R20 105W XL Golden Eagle - R$ 529,90</div>
+                                            <div class="medida-option" data-medida="265/50 R20">265/50 R20 (2 Modelos Denali) - a partir de R$ 629,90</div>
+                                            <div class="medida-option" data-medida="275/40 R20">275/40 R20 106W XL Peregrine SUV - R$ 589,90</div>
+                                            <div class="medida-option" data-medida="315/35 R20">315/35 R20 110W XL Peregrine SUV - R$ 699,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 21 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 21 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="275/45 R21">275/45 R21 110Y XL Peregrine SUV - R$ 749,90</div>
+                                            <div class="medida-option" data-medida="295/35 R21">295/35 R21 107V XL Peregrine SUV - R$ 669,90</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- ARO 22 -->
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 22 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option" data-medida="265/35 R22">265/35 R22 102W XL Peregrine SUV - R$ 569,90</div>
+                                            <div class="medida-option" data-medida="265/40 R22">265/40 R22 106W XL Peregrine SUV - R$ 699,90</div>
+                                            <div class="medida-option" data-medida="275/40 R22">275/40 R22 107Y XL Peregrine SUV - R$ 729,90</div>
+                                            <div class="medida-option" data-medida="285/35 R22">285/35 R22 106W XL Peregrine SUV - R$ 669,90</div>
+                                            <div class="medida-option" data-medida="285/40 R22">285/40 R22 110W XL Peregrine SUV - R$ 699,90</div>
+                                            <div class="medida-option" data-medida="315/30 R22">315/30 R22 107W XL Peregrine SUV - R$ 749,90</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Menu de Aros para RODAS ESPORTIVAS -->
+                                <div class="aros-mega-menu" id="rodasMegaMenu">
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 14 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option roda-option" data-roda-key="Roda Aro 14 Black">Roda Esportiva Aro 14 Black - R$ 449,90</div>
+                                        </div>
+                                    </div>
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 15 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option roda-option" data-roda-key="Roda Aro 15 Sport">Roda Esportiva Aro 15 Sport - R$ 529,90</div>
+                                        </div>
+                                    </div>
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 16 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option roda-option" data-roda-key="Roda Aro 16 Turbo">Roda Esportiva Aro 16 Turbo - R$ 619,90</div>
+                                        </div>
+                                    </div>
+                                    <div class="aro-item-group">
+                                        <div class="aro-header">Aro 17 <i class="fa-solid fa-caret-right"></i></div>
+                                        <div class="medidas-subbox">
+                                            <div class="medida-option roda-option" data-roda-key="Roda Aro 17 GT">Roda Esportiva Aro 17 GT - R$ 689,90</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="button" id="addToCartBtn" class="btn-add-cart">
+                                <i class="fa-solid fa-cart-plus"></i> Adicionar ao Carrinho
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3A: Linha Denali Golden Eagle & Golden Eagle + (Passeio & Alta Performance) -->
+    <section class="sec-produtos sec-golden-eagle" id="linha-golden-eagle">
+        <div class="container">
+            <div class="section-header-row">
+                <div class="section-title aligned-left">
+                    <span class="line-pill pill-speed"><i class="fa-solid fa-gauge-high"></i> PASSEIO & ALTA PERFORMANCE</span>
+                    <h2>LINHA <span>DENALI GOLDEN EAGLE</span></h2>
+                    <p>Conforto silencioso, estabilidade em pista seca e molhada e alta durabilidade. Aros 15 ao 20.</p>
+                </div>
+                <div class="aro-filter-pills" data-target-grid="gridGoldenEagle">
+                    <button type="button" class="aro-pill active" data-aro-filter="R15">Aro 15</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R16">Aro 16</button>
+                    <button type="button" class="aro-pill" data-aro-filter="17">Aro 17</button>
+                    <button type="button" class="aro-pill" data-aro-filter="18">Aro 18</button>
+                    <button type="button" class="aro-pill" data-aro-filter="19">Aro 19</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R20">Aro 20</button>
+                </div>
+            </div>
+
+            <div class="carousel-row-shell" id="shellGoldenEagle">
+                <div class="products-grid single-row-grid" id="gridGoldenEagle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3B: Linha Denali Wolverine A/T (SUVs, Pick-ups & Uso Misto) -->
+    <section class="sec-produtos sec-wolverine-at" id="linha-wolverine">
+        <div class="container">
+            <div class="section-header-row">
+                <div class="section-title aligned-left">
+                    <span class="line-pill pill-terrain"><i class="fa-solid fa-mountain-sun"></i> SUV & PICK-UP • ALL-TERRAIN</span>
+                    <h2>LINHA <span>DENALI WOLVERINE A/T</span></h2>
+                    <p>Tração reforçada para asfalto, terra, chuva e carga pesada. Modelos WV06, WV09 e WV11 WL.</p>
+                </div>
+                <div class="aro-filter-pills" data-target-grid="gridWolverineAT">
+                    <button type="button" class="aro-pill" data-aro-filter="R15">Aro 15</button>
+                    <button type="button" class="aro-pill active" data-aro-filter="R16">Aro 16</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R17">Aro 17</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R18">Aro 18</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R20">Aro 20</button>
+                </div>
+            </div>
+
+            <div class="carousel-row-shell" id="shellWolverineAT">
+                <div class="products-grid single-row-grid" id="gridWolverineAT"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3C: Linha Denali Peregrine & Peregrine SUV (Esportivos & Aros Grandes) -->
+    <section class="sec-produtos sec-peregrine" id="linha-peregrine">
+        <div class="container">
+            <div class="section-header-row">
+                <div class="section-title aligned-left">
+                    <span class="line-pill pill-sport"><i class="fa-solid fa-fire"></i> ESPORTIVO & SUV PREMIUM</span>
+                    <h2>LINHA <span>DENALI PEREGRINE</span></h2>
+                    <p>Perfil esportivo, resposta rápida na direção e visual agressivo do Aro 18 ao Aro 22.</p>
+                </div>
+                <div class="aro-filter-pills" data-target-grid="gridPeregrine">
+                    <button type="button" class="aro-pill" data-aro-filter="R18">Aro 18</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R19">Aro 19</button>
+                    <button type="button" class="aro-pill active" data-aro-filter="20">Aro 20</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R21">Aro 21</button>
+                    <button type="button" class="aro-pill" data-aro-filter="R22">Aro 22</button>
+                </div>
+            </div>
+
+            <div class="carousel-row-shell" id="shellPeregrine">
+                <div class="products-grid single-row-grid" id="gridPeregrine"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Rodas Esportivas -->
+    <section class="sec-produtos" id="rodas">
+        <div class="container">
+            <div class="section-title">
+                <h2>RODAS <span>ESPORTIVAS</span></h2>
+                <p>Design moderno e acabamento impecável para valorizar o visual do seu carro.</p>
+            </div>
+
+            <div class="products-grid single-row-grid">
+                <!-- Card Roda 1 -->
+                <div class="product-card">
+                    <span class="badge-card-promo">Lançamento</span>
+                    <div class="product-img-wrapper">
+                        <img
+                            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Ccircle cx='110' cy='110' r='96' fill='%23121417' stroke='%23ffb703' stroke-width='6'/%3E%3Ccircle cx='110' cy='110' r='74' fill='none' stroke='%23e2e8f0' stroke-width='4'/%3E%3Cg stroke='%23f8fafc' stroke-width='9' stroke-linecap='round'%3E%3Cline x1='110' y1='38' x2='110' y2='182'/%3E%3Cline x1='38' y1='110' x2='182' y2='110'/%3E%3Cline x1='59' y1='59' x2='161' y2='161'/%3E%3Cline x1='161' y1='59' x2='59' y2='161'/%3E%3C/g%3E%3Ccircle cx='110' cy='110' r='26' fill='%23121417' stroke='%23ffb703' stroke-width='4'/%3E%3Ccircle cx='110' cy='110' r='8' fill='%23ffb703'/%3E%3C/svg%3E"
+                            data-fallback="./assets/img/roda-1.png"
+                            onerror="if(!this.dataset.done){this.dataset.done='1';this.src=this.dataset.fallback;}"
+                            alt="Roda Esportiva Aro 14 Black"
+                            class="product-img"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rodas</span>
+                        <h3 class="product-title">Roda Esportiva Aro 14 Black</h3>
+                        <p class="product-desc">Acabamento diamantado e preto fosco, liga leve de alta resistência.</p>
+                        <div class="product-price-box">
+                            <small>A partir de</small>
+                            <div class="price">R$ 449,90</div>
+                            <span class="installment">ou 6x de R$ 74,98 sem juros</span>
+                        </div>
+                        <button type="button" class="btn-card-buy" onclick="abrirDetalhesProduto('Rodas', 'Roda Esportiva Aro 14 Black', 449.90, 'Aro 14', '14 polegadas', 'Liga Leve Diamantada/Preto Fosco', 'Padrão Universal 4 furos', 'Global Tech Web')">
+                            <i class="fa-solid fa-circle-info"></i> Ver Detalhes
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Roda 2 -->
+                <div class="product-card">
+                    <span class="badge-card-promo">Esportiva</span>
+                    <div class="product-img-wrapper">
+                        <img
+                            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Ccircle cx='110' cy='110' r='96' fill='%231a1d21' stroke='%23ffb703' stroke-width='6'/%3E%3Ccircle cx='110' cy='110' r='74' fill='none' stroke='%23cbd5e1' stroke-width='4'/%3E%3Cg fill='none' stroke='%23ffb703' stroke-width='7' stroke-linejoin='round'%3E%3Cpath d='M110 108 L92 42 L128 42 Z'/%3E%3Cpath d='M110 108 L176 92 L176 128 Z'/%3E%3Cpath d='M110 108 L128 178 L92 178 Z'/%3E%3Cpath d='M110 108 L44 128 L44 92 Z'/%3E%3C/g%3E%3Ccircle cx='110' cy='110' r='22' fill='%23121417' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E"
+                            data-fallback="./assets/img/roda-2.webp"
+                            onerror="if(!this.dataset.done){this.dataset.done='1';this.src=this.dataset.fallback;}"
+                            alt="Roda Esportiva Aro 15 Sport"
+                            class="product-img"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rodas</span>
+                        <h3 class="product-title">Roda Esportiva Aro 15 Sport</h3>
+                        <p class="product-desc">Design exclusivo em V, leveza e estética esportiva para veículos passeio.</p>
+                        <div class="product-price-box">
+                            <small>A partir de</small>
+                            <div class="price">R$ 529,90</div>
+                            <span class="installment">ou 6x de R$ 88,31 sem juros</span>
+                        </div>
+                        <button type="button" class="btn-card-buy" onclick="abrirDetalhesProduto('Rodas', 'Roda Esportiva Aro 15 Sport', 529.90, 'Aro 15', '15 polegadas', 'Liga Leve Esportiva Design V', 'Padrão Universal 4/5 furos', 'Global Tech Web')">
+                            <i class="fa-solid fa-circle-info"></i> Ver Detalhes
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Roda 3 -->
+                <div class="product-card">
+                    <span class="badge-card-promo">Mais Vendida</span>
+                    <div class="product-img-wrapper">
+                        <img
+                            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Ccircle cx='110' cy='110' r='96' fill='%23121417' stroke='%23fb8500' stroke-width='6'/%3E%3Ccircle cx='110' cy='110' r='74' fill='none' stroke='%2394a3b8' stroke-width='4'/%3E%3Cg stroke='%23fb8500' stroke-width='8' stroke-linecap='round'%3E%3Cline x1='110' y1='40' x2='132' y2='106'/%3E%3Cline x1='180' y1='110' x2='114' y2='132'/%3E%3Cline x1='110' y1='180' x2='88' y2='114'/%3E%3Cline x1='40' y1='110' x2='106' y2='88'/%3E%3Cline x1='160' y1='60' x2='122' y2='118'/%3E%3Cline x1='160' y1='160' x2='102' y2='122'/%3E%3Cline x1='60' y1='160' x2='98' y2='102'/%3E%3Cline x1='60' y1='60' x2='118' y2='98'/%3E%3C/g%3E%3Ccircle cx='110' cy='110' r='24' fill='%231a1d21' stroke='%23ffb703' stroke-width='4'/%3E%3C/svg%3E"
+                            data-fallback="./assets/img/roda-3.jpg"
+                            onerror="if(!this.dataset.done){this.dataset.done='1';this.src=this.dataset.fallback;}"
+                            alt="Roda Esportiva Aro 16 Turbo"
+                            class="product-img"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rodas</span>
+                        <h3 class="product-title">Roda Esportiva Aro 16 Turbo</h3>
+                        <p class="product-desc">Alta resistência e estilo aerodinâmico que destaca seu carro na pista.</p>
+                        <div class="product-price-box">
+                            <small>A partir de</small>
+                            <div class="price">R$ 619,90</div>
+                            <span class="installment">ou 6x de R$ 103,31 sem juros</span>
+                        </div>
+                        <button type="button" class="btn-card-buy" onclick="abrirDetalhesProduto('Rodas', 'Roda Esportiva Aro 16 Turbo', 619.90, 'Aro 16', '16 polegadas', 'Liga Leve Aerodinâmica', 'Padrão Esportivo Reforçado', 'Global Tech Web')">
+                            <i class="fa-solid fa-circle-info"></i> Ver Detalhes
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Roda 4 -->
+                <div class="product-card">
+                    <span class="badge-card-promo">Destaque</span>
+                    <div class="product-img-wrapper">
+                        <img
+                            src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Ccircle cx='110' cy='110' r='96' fill='%23272c33' stroke='%23ffb703' stroke-width='6'/%3E%3Ccircle cx='110' cy='110' r='74' fill='none' stroke='%23cbd5e1' stroke-width='4'/%3E%3Cg stroke='%23e2e8f0' stroke-width='10' stroke-linecap='round'%3E%3Cline x1='110' y1='42' x2='110' y2='178'/%3E%3Cline x1='42' y1='110' x2='178' y2='110'/%3E%3Cline x1='62' y1='62' x2='158' y2='158'/%3E%3Cline x1='158' y1='62' x2='62' y2='158'/%3E%3Cline x1='110' y1='42' x2='158' y2='62'/%3E%3C/g%3E%3Ccircle cx='110' cy='110' r='25' fill='%23121417' stroke='%23ffb703' stroke-width='4'/%3E%3C/svg%3E"
+                            data-fallback="./assets/img/roda-4.jpg"
+                            onerror="if(!this.dataset.done){this.dataset.done='1';this.src=this.dataset.fallback;}"
+                            alt="Roda Esportiva Aro 17 GT"
+                            class="product-img"
+                        >
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Rodas</span>
+                        <h3 class="product-title">Roda Esportiva Aro 17 GT</h3>
+                        <p class="product-desc">Acabamento grafite acetinado para sedãs e SUVs esportivos.</p>
+                        <div class="product-price-box">
+                            <small>A partir de</small>
+                            <div class="price">R$ 689,90</div>
+                            <span class="installment">ou 6x de R$ 114,98 sem juros</span>
+                        </div>
+                        <button type="button" class="btn-card-buy" onclick="abrirDetalhesProduto('Rodas', 'Roda Esportiva Aro 17 GT', 689.90, 'Aro 17', '17 polegadas', 'Liga Leve Grafite Acetinado', 'Padrão 5 furos', 'Global Tech Web')">
+                            <i class="fa-solid fa-circle-info"></i> Ver Detalhes
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Banner de Destaque Mercado Livre -->
+    <section class="sec-mercadolivre" id="mercadolivre">
+        <div class="container">
+            <div class="ml-banner-card">
+                <div class="ml-icon-wrapper">
+                    <i class="fa-solid fa-handshake"></i>
+                </div>
+                <div class="ml-content">
+                    <span class="ml-tag">LOJA OFICIAL</span>
+                    <h2>Compre Também Pelo <span class="highlight-ml">Mercado Livre</span></h2>
+                    <p>Aproveite todos os benefícios do Mercado Envios Full, Compra Garantida e parcelamento facilitado diretamente na nossa loja oficial do Mercado Livre.</p>
+                    <ul class="ml-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Envio Rápido para Todo Brasil</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Compra 100% Protegida</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Parcelamento no Cartão</li>
+                    </ul>
+                </div>
+                <div class="ml-action">
+                    <a href="https://lista.mercadolivre.com.br/" target="_blank" rel="noopener noreferrer" class="btn-ml">
+                        Acessar Loja no Mercado Livre <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Seleção de Marcas por Medida (Ao clicar na medida) -->
+    <div class="brands-modal-overlay" id="brandsModalOverlay">
+        <div class="brands-modal">
+            <div class="brands-modal-header">
+                <h3><i class="fa-solid fa-tags"></i> Opções para Medida: <span id="modalMedidaTitle">175/70 R13</span></h3>
+                <button type="button" class="close-brands-modal" id="closeBrandsModal">&times;</button>
+            </div>
+            <div class="brands-modal-body" id="brandsCardsContainer">
+                <!-- Cards das marcas serão inseridos dinamicamente via JavaScript -->
+            </div>
+            <div class="brands-modal-footer">
+                <button type="button" class="btn-close-modal-footer" id="closeBrandsFooter">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sub-tela Lateral (Direita -> Esquerda) de Informações Detalhadas do Produto -->
+    <div class="product-details-modal-overlay" id="productDetailsModal">
+        <div class="product-details-modal">
+            <div class="details-modal-header">
+                <h3><i class="fa-solid fa-circle-info"></i> Detalhes do Produto</h3>
+                <button type="button" class="close-details-modal" id="closeDetailsModal" aria-label="Fechar">&times;</button>
+            </div>
+            <div class="details-modal-body">
+                <div class="details-info-grid">
+                    <div class="detail-row">
+                        <span class="detail-label"><i class="fa-solid fa-tag"></i> Produto:</span>
+                        <strong class="detail-value" id="detProdNome">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label"><i class="fa-solid fa-industry"></i> Marca:</span>
+                        <span class="detail-value" id="detProdMarca">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label"><i class="fa-solid fa-circle-dot"></i> Aro:</span>
+                        <span class="detail-value" id="detProdAro">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label"><i class="fa-solid fa-ruler-combined"></i> Tamanho / Medida:</span>
+                        <span class="detail-value" id="detProdTamanho">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label"><i class="fa-solid fa-list-check"></i> Especificações:</span>
+                        <span class="detail-value" id="detProdEspecificacoes">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label"><i class="fa-solid fa-wrench"></i> Engate / Compatibilidade:</span>
+                        <span class="detail-value" id="detProdEngate">-</span>
+                    </div>
+                    <div class="detail-row highlight-price-row">
+                        <span class="detail-label"><i class="fa-solid fa-money-bill-wave"></i> Valor Unitário:</span>
+                        <strong class="detail-value price-highlight" id="detProdValor">R$ 0,00</strong>
+                    </div>
+                </div>
+            </div>
+            <div class="details-modal-footer">
+                <button type="button" class="btn-details-continue" id="detailsContinueShopping">Continuar Comprando</button>
+                <button type="button" class="btn-details-checkout" id="detailsProceedCheckout">
+                    <i class="fa-solid fa-cart-plus"></i> Comprar Produto
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sub-tela Lateral (Direita -> Esquerda) de Finalização / Carrinho (Checkout Mercado Pago) -->
+    <div class="cart-modal-overlay" id="cartModal">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3><i class="fa-solid fa-cart-shopping"></i> Finalizar Pedido</h3>
+                <button type="button" class="close-modal" id="closeModal" aria-label="Fechar">&times;</button>
+            </div>
+            <div class="cart-body">
+                <div class="checkout-section-title">1. Produtos Escolhidos</div>
+                <div id="cartItemsList">
+                    <p class="empty-cart-msg">Nenhum produto selecionado.</p>
+                </div>
+
+                <!-- Opção de Retirada na Loja vs Endereço -->
+                <div class="checkout-section-title" style="margin-top: 22px;">2. Forma de Recebimento</div>
+                <div class="delivery-options">
+                    <label class="delivery-option">
+                        <input type="radio" name="deliveryMethod" value="Retirar na Loja" id="tipoRetiradaLoja" checked>
+                        <span><i class="fa-solid fa-store"></i> Retirar na Loja (Instalação Grátis)</span>
+                    </label>
+                    <label class="delivery-option">
+                        <input type="radio" name="deliveryMethod" value="Receber em Endereço" id="tipoEntregaEndereco">
+                        <span><i class="fa-solid fa-truck-fast"></i> Receber no Endereço / Entrega</span>
+                    </label>
+                </div>
+
+                <!-- Card de Endereço (Aparece apenas se escolher Receber no Endereço) -->
+                <div id="addressSection" style="display: none; margin-top: 16px;">
+                    <div class="checkout-section-title">Endereço de Recebimento</div>
+                    <div class="address-form-grid">
+                        <div class="form-group-addr full-width">
+                            <input type="text" id="endRua" placeholder="Rua / Avenida">
+                        </div>
+                        <div class="form-group-addr">
+                            <input type="text" id="endNumero" placeholder="Número">
+                        </div>
+                        <div class="form-group-addr">
+                            <input type="text" id="endBairro" placeholder="Bairro">
+                        </div>
+                        <div class="form-group-addr full-width">
+                            <input type="text" id="endCidade" placeholder="Cidade / Estado">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mp-notice-box">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>Ao clicar em <strong>Ir para o Mercado Pago</strong>, você será direcionado ao checkout seguro do Mercado Pago para concluir o pagamento.</span>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Valor Total:</span>
+                    <strong id="cartTotalPrice">R$ 0,00</strong>
+                </div>
+                <div class="cart-actions-modal">
+                    <button type="button" class="btn-continue" id="continueShopping">Continuar Comprando</button>
+                    <button type="button" class="btn-checkout" id="checkoutBtn">
+                        <i class="fa-solid fa-lock"></i> Ir para o Mercado Pago
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé Completo e Otimizado -->
+    <footer class="main-footer" id="contato">
+        <div class="footer-top-accent"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Coluna 1: Sobre a Empresa -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <h3>LÉO PNEUS <span>&</span> RODAS</h3>
+                        <small>QUALIDADE E SEGURANÇA</small>
+                    </div>
+                    <p class="footer-desc">
+                        Especialistas em pneus nacionais e importados e rodas esportivas com foco em atendimento rápido, transparência e instalação profissional.
+                    </p>
+                    <p class="footer-cnpj">
+                        <i class="fa-solid fa-building"></i> CNPJ: 64.614.614/0001-23
+                    </p>
+                    <p class="footer-contact-email">
+                        <i class="fa-solid fa-envelope"></i> rstenorio2015@gmail.com
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Principais Marcas -->
+                <div class="footer-col">
+                    <h4>Principais Marcas</h4>
+                    <ul class="footer-links-list brands-list-grid">
+                        <li><i class="fa-solid fa-angle-right"></i> Denali</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Pirelli</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Michelin</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Bridgestone</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Goodyear</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Continental</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Firestone</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Dunlop</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Yokohama</li>
+                        <li><i class="fa-solid fa-angle-right"></i> Hankook</li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Formas de Pagamento -->
+                <div class="footer-col">
+                    <h4>Formas de Pagamento</h4>
+                    <p class="footer-text-muted">Facilitamos seu pagamento na loja, na entrega ou via Mercado Pago:</p>
+                    <div class="payment-icons-grid">
+                        <span><i class="fa-brands fa-pix"></i> Pix</span>
+                        <span><i class="fa-regular fa-credit-card"></i> Crédito até 12x</span>
+                        <span><i class="fa-solid fa-credit-card"></i> Débito</span>
+                        <span><i class="fa-solid fa-money-bill-wave"></i> Dinheiro</span>
+                        <span><i class="fa-solid fa-handshake"></i> Mercado Pago</span>
+                    </div>
+                </div>
+
+                <!-- Coluna 4: Contato -->
+                <div class="footer-col">
+                    <h4>Atendimento & Contato</h4>
+                    <ul class="footer-contact-info">
+                        <li>
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div>
+                                <strong>WhatsApp Vendas:</strong><br>
+                                <a href="https://wa.me/5511970748112?text=Olá!%20Vim%20pelo%20site%20Léo%20Pneus%20e%20Rodas." target="_blank" rel="noopener noreferrer">(11) 97074-8112</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-clock"></i>
+                            <div>
+                                <strong>Horário de Atendimento:</strong><br>
+                                Seg a Sex: 08:00 às 18:00<br>
+                                Sábado: 08:00 às 14:00
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <strong>Garantia:</strong><br>
+                                5 anos contra defeitos de fabricação
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Léo Pneus e Rodas - Todos os direitos reservados.</p>
+                <p class="footer-dev">Desenvolvido por <strong>Global Tech Web</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Customizado -->
+    <script src="script-2.js"></script>
+</body>
+</html>
